@@ -1,0 +1,92 @@
+body {
+  background: url("industrie.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.container {
+  max-width: 380px;
+  margin: auto;
+  margin-top: 100px;
+  text-align: center;
+  border-radius: 20px;
+  padding: 40px;
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.8);
+  box-sizing: border-box;
+}
+
+.alert {
+  color: #fff;
+  text-align: center;
+  font-weight: bold;
+  display: none;
+}
+
+h1 {
+  color: #fff;
+  text-align: center;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  margin: 10px 0;
+  outline: none;
+  background-color: transparent;
+  color: #fff;
+  padding: 10px 6px;
+  font-size: 18px;
+  font-weight: bold;
+  box-sizing: border-box;
+  border: none;
+  border-bottom: 1px #fff solid;
+}
+
+button {
+  width: 80%;
+  border-radius: 12px;
+  padding: 10px;
+  background-color: grey;
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+  outline: none;
+  cursor: pointer;
+  margin: 30px 10px 0px 10px;
+}
+
+.table {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+table {
+  width: 40%;
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.8);
+  border-radius: 10px;
+  border-collapse: collapse;
+}
+
+table thead tr td {
+  border-bottom: none;
+}
+
+tr,
+td {
+  border: none;
+  border-bottom: 1px solid white;
+  border-collapse: collapse;
+  text-align: center;
+  padding: 10px;
+}
+
+td {
+  width: 50%;
+}
+
+td:nth-child(1) {
+  border-right: 1px solid white;
+}
